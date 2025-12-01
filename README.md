@@ -1,3 +1,5 @@
+[![Kaggle](https://img.shields.io/badge/Kaggle-Notebook-blue?style=for-the-badge&logo=kaggle)](https://www.kaggle.com/code/sergiikavun/ai-enterprise-agents)
+
 # Enterprise Agents Capstone Project  
 
 **Track**: Enterprise Agents  
@@ -48,3 +50,5 @@ Asyncio for real-time agent coordination
 |   `ai-enterprise-agents.ipynb`     | Full runnable Kaggle notebook |
 | `enterprise_agents_results.csv`    | Simulation results dataset    |
 | `requirements.txt`                 | Python dependencies           |
+
+[![Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/sergiikavun/ai-enterprise-agents)
